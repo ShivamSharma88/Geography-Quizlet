@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dfd2e2525c18c4c009ee650ea7e83a9f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dfd2e2525c18c4c009ee650ea7e83a9f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dfd2e2525c18c4c009ee650ea7e83a9f = L.map(
+                "map_dfd2e2525c18c4c009ee650ea7e83a9f",
+                {
+                    center: [20.5937, 78.9629],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5495ce0f0e07fc3687a2dc75fe3ab60e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5495ce0f0e07fc3687a2dc75fe3ab60e.addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+            var marker_1a6248c118cf3af090f14377c41a5314 = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_fd7d1572390dbfd98b84bb897bdc3065 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c015af5afa0d42005c37a334f5a274c8 = $(`<div id="html_c015af5afa0d42005c37a334f5a274c8" style="width: 100.0%; height: 100.0%;">Hint: This question might be related to New York! 🌍</div>`)[0];
+                popup_fd7d1572390dbfd98b84bb897bdc3065.setContent(html_c015af5afa0d42005c37a334f5a274c8);
+            
+        
+
+        marker_1a6248c118cf3af090f14377c41a5314.bindPopup(popup_fd7d1572390dbfd98b84bb897bdc3065)
+        ;
+
+        
+    
+    
+            marker_1a6248c118cf3af090f14377c41a5314.bindTooltip(
+                `<div>
+                     Hint for Q1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_537871273d583a8be85ee04550960ed8 = L.marker(
+                [48.8566, 2.3522],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_c0727b1f1589a23a8e4f088f9210bbc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_098ece09cedce53f4fb5c1d555da1d91 = $(`<div id="html_098ece09cedce53f4fb5c1d555da1d91" style="width: 100.0%; height: 100.0%;">Hint: This question might be related to Paris! 🌍</div>`)[0];
+                popup_c0727b1f1589a23a8e4f088f9210bbc0.setContent(html_098ece09cedce53f4fb5c1d555da1d91);
+            
+        
+
+        marker_537871273d583a8be85ee04550960ed8.bindPopup(popup_c0727b1f1589a23a8e4f088f9210bbc0)
+        ;
+
+        
+    
+    
+            marker_537871273d583a8be85ee04550960ed8.bindTooltip(
+                `<div>
+                     Hint for Q2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d36c6a3cac333fa73c266714923dbc9c = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_9ad49e334c549bb2d86aa041e3b42845 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf1730345b248e5ebdef2f4d7506c6ac = $(`<div id="html_cf1730345b248e5ebdef2f4d7506c6ac" style="width: 100.0%; height: 100.0%;">Hint: This question might be related to New York! 🌍</div>`)[0];
+                popup_9ad49e334c549bb2d86aa041e3b42845.setContent(html_cf1730345b248e5ebdef2f4d7506c6ac);
+            
+        
+
+        marker_d36c6a3cac333fa73c266714923dbc9c.bindPopup(popup_9ad49e334c549bb2d86aa041e3b42845)
+        ;
+
+        
+    
+    
+            marker_d36c6a3cac333fa73c266714923dbc9c.bindTooltip(
+                `<div>
+                     Hint for Q3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fa4ee7f1c48776842f28fc896d507220 = L.marker(
+                [35.6895, 139.6917],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_50d7b82bb0aa8d206d4e0ca9a6595f46 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_759a9b6c04350fd018ccf603fcee10c8 = $(`<div id="html_759a9b6c04350fd018ccf603fcee10c8" style="width: 100.0%; height: 100.0%;">Hint: This question might be related to Tokyo! 🌍</div>`)[0];
+                popup_50d7b82bb0aa8d206d4e0ca9a6595f46.setContent(html_759a9b6c04350fd018ccf603fcee10c8);
+            
+        
+
+        marker_fa4ee7f1c48776842f28fc896d507220.bindPopup(popup_50d7b82bb0aa8d206d4e0ca9a6595f46)
+        ;
+
+        
+    
+    
+            marker_fa4ee7f1c48776842f28fc896d507220.bindTooltip(
+                `<div>
+                     Hint for Q4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_610e0eaca055c4cd5937ab02787c4b5d = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_0137df3c04b0abe0eb9603a1e9add695 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abfc0a06402a3ab7e3d507075f4f8b34 = $(`<div id="html_abfc0a06402a3ab7e3d507075f4f8b34" style="width: 100.0%; height: 100.0%;">Hint: This question might be related to New York! 🌍</div>`)[0];
+                popup_0137df3c04b0abe0eb9603a1e9add695.setContent(html_abfc0a06402a3ab7e3d507075f4f8b34);
+            
+        
+
+        marker_610e0eaca055c4cd5937ab02787c4b5d.bindPopup(popup_0137df3c04b0abe0eb9603a1e9add695)
+        ;
+
+        
+    
+    
+            marker_610e0eaca055c4cd5937ab02787c4b5d.bindTooltip(
+                `<div>
+                     Hint for Q5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_02ac1c22b3602813f9db4106f96ff54a = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_c5b0e055b8afa32860b78817f3058207 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d12ad98621870ec4a6ad95f541dfb3e0 = $(`<div id="html_d12ad98621870ec4a6ad95f541dfb3e0" style="width: 100.0%; height: 100.0%;">Rounds Played: 0, Score: 0 🎯</div>`)[0];
+                popup_c5b0e055b8afa32860b78817f3058207.setContent(html_d12ad98621870ec4a6ad95f541dfb3e0);
+            
+        
+
+        marker_02ac1c22b3602813f9db4106f96ff54a.bindPopup(popup_c5b0e055b8afa32860b78817f3058207)
+        ;
+
+        
+    
+    
+            marker_02ac1c22b3602813f9db4106f96ff54a.bindTooltip(
+                `<div>
+                     Your Score
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a75a01bec017d994a2715a4350b85da9 = L.marker(
+                [10.0, 0.0],
+                {
+}
+            ).addTo(map_dfd2e2525c18c4c009ee650ea7e83a9f);
+        
+    
+        var popup_557c507134c44a2170d82bab77e01b78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8cbeff4aead9a22ca37cc29eb94ef3b2 = $(`<div id="html_8cbeff4aead9a22ca37cc29eb94ef3b2" style="width: 100.0%; height: 100.0%;">Made by: Tek Narayan Yadav, Shivam Sharma, Abhishek Kumar Singh</div>`)[0];
+                popup_557c507134c44a2170d82bab77e01b78.setContent(html_8cbeff4aead9a22ca37cc29eb94ef3b2);
+            
+        
+
+        marker_a75a01bec017d994a2715a4350b85da9.bindPopup(popup_557c507134c44a2170d82bab77e01b78)
+        ;
+
+        
+    
+    
+            marker_a75a01bec017d994a2715a4350b85da9.bindTooltip(
+                `<div>
+                     Credits 🏆
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
